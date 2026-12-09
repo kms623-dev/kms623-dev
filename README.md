@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+- NOW IT IS EMPTY ㅠㅠ
+
 <!--
 **kms623-dev/kms623-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
